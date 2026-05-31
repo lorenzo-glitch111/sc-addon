@@ -1,0 +1,10 @@
+{
+  "name": "sc-private-addon",
+  "version": "1.0.0",
+  "description": "Addon privato Stremio",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
